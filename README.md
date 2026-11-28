@@ -1,8 +1,8 @@
 # HomeLedger — Household Budget Site
 
 [![make.fun](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![make.fun entry](https://make.fun/badge/Anggit98tkj/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![make.fun bounty](https://make.fun/badge/Anggit98tkj/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![make.fun entry](https://make.fun/badge/best-household-budget-site-20261126-1457/Anggit98tkj/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![make.fun bounty](https://make.fun/badge/best-household-budget-site-20261126-1457/Anggit98tkj/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 
 HomeLedger is a household budget site that runs from static files in any
 browser, on a desktop and on a phone, with no network request. It is my
